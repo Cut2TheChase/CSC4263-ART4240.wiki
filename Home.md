@@ -60,7 +60,7 @@ The Levels sequence of events is as follows:
    * Player shown fishing rod can attack diagonally in addition to horizontally 
    * Player shown some objects are pulled to you while others pull you to them when the fishing rod is used
 10. (TBD) Introduction of any additional enemies
-11. (TBD) Puzzle 1
+11. (TBD) Puzzle 1 (Possibly involving upward movement and platforming)
 12. (TBD) Puzzle 2 involving enemies
 14. (TBD) Pre Boss area 
 15. (TBD) Boss
