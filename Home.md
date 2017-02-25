@@ -21,8 +21,26 @@ The game will be broken into basically three types of scenes differentiated enti
 
    3.  The final will be a "Hybrid" camera style and will involve the camera moving dynamically within a defined static space.  In other words the camera will follow the player dynamically until certain x or y values are reached at which point the camera and the player will be unable to move any further in the given direction. 
 
-### Tutorial
-The goal is to design the game in such a way as to avoid unnecessary breaks in the flow of gameplay.  We seek to strategically teach the player through gameplay as they progress through the game, as opposed to implementing text based or cutscene based tutorials.
+### GameFlow
+The goal is to design the game in such a way as to avoid unnecessary breaks in the flow of gameplay.  We seek to strategically teach the player through gameplay as they progress through the game, as opposed to implementing formal text based or cutscene based tutorials.
+
+The Levels sequence of events is as follows:
+
+1. Player begins in an empty scene with a wall to their left
+   * The player is forced to move forward teaching the ultimate goal of left to right traversal of the level
+   * Player is introduced to dynamic camera movement 
+2. Player encounters single enemy spawning directly to right of player.  Upon enemy spawn health bar is displayed and becomes full
+   * Player is introduced to simple button mashing attack mechanic
+   * Player is introduced to antagonist of game and the qualifications of losing a life (losing all health)
+3. Player Encounters multiple enemies that spawn around the player. (Enemies behind player spawn out of aggro range initially)
+   * Although player knows to move forward the player now sees enemies can appear in any direction
+   * Player is introduced to range of weapon as he/she fights enemies in multiple locations in the 2.5D Space
+   * Player introduced to Static camera scene, which requires a condition (killing the enemies) before allowing the player to progress
+   * Player shown the Player character may need to move left to accomplish an objective before being able to progress
+4. Player falls vertically down into an unavoidable trap.  Must jump to escape.
+   * Player introduced to the jumping mechanic
+   * Seed planted for future platforming
+5. Player introduced
 
 
 
