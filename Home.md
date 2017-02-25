@@ -9,7 +9,7 @@ Welcome to the UPtown Pigeon gaming wiki!
 
 # Influences
 
-# Level Design
+# [Level Design](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Level-Design)
 
 ### Scene Design 
 
