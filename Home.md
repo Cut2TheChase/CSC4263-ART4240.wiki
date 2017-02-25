@@ -40,7 +40,32 @@ The Levels sequence of events is as follows:
 4. Player falls vertically down into an unavoidable trap.  Must jump to escape.
    * Player introduced to the jumping mechanic
    * Seed planted for future platforming
-5. Player introduced
+5. Player encounters first Static camera lock event in which all enemies must be killed.  
+   * Player receives first memory upon completion (must be picked up before progress can be made)
+   * Player associates memory with progression (be it story or otherwise)
+6. Player receives fishing rod from memory, and fishing rod attack animation is automatically shown to player upon acquisition
+   * Player shown memories can grant special items
+   * Player shown fishing rod has a longer range than primary weapon
+6. Player encounter 2nd Static camera lone enemy is placed out of reach of character sword forcing player to attack with fishing rod. Attacking with fishing rod pulls enemy to player without killing it allowing for further progress.
+   * Player shown fishing rod pulls enemies to the player
+   * Player shown fishing rod does less damage than primary weapon
+   * Player shown fishing rod can stun enemies
+   * Player associates fishing rod with puzzle solving
+   * Player shown he/she must switch between fishing rod and sword to defeat enemies
+7. Player encounters screen with enemies and impassable crevice with object on side opposite player.  The object should have a strong indication it can be moved.  Player will naturally attempt to use fishing rod on box because it is the only item introduced which has interacted with objects at range
+   * Player shown fishing rod can interact with both enemies and world objects
+   * fishing rod further associated with puzzle solving
+8. Player battles through more enemies to break up tutorial and basic beat em up fun
+9. Player eventually encounters screen with similar design to object previously encountered.  This object, however, is on a higher plane than the player and pulls the player to it. Allowing player to pass impassable terrain.
+   * Player shown fishing rod can attack diagonally in addition to horizontally 
+   * Player shown some objects are pulled to you while others pull you to them when the fishing rod is used
+10. (TBD) Introduction of any additional enemies
+11. (TBD) Puzzle 1
+12. (TBD) Puzzle 2 involving enemies
+14. (TBD) Pre Boss area 
+15. (TBD) Boss
+
+
 
 
 
