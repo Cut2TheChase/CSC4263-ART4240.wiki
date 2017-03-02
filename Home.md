@@ -66,7 +66,4 @@ The Levels sequence of events is as follows:
 15. (TBD) Boss
 
 
-
-
-
 # Implementation
