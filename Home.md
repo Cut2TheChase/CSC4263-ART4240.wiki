@@ -20,7 +20,7 @@ Welcome to the UPtown Pigeon gaming wiki!
 # Plot Summary
 
 # [Influences](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Influences)
-### Castle Crashers 
+### [Castle Crashers](https://www.youtube.com/watch?v=9d0VXoJ5qyc) 
 Castle Crashers is a great example of a 2.5D Brawler, and is our main influence for this aspect of the game. We have looked at this game majorily for our movement both for the camera and the Player.
    ![](http://www.mobygames.com/images/shots/l/430538-castle-crashers-xbox-360-screenshot-dive-in-and-throw-combos.jpg)
 
