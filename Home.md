@@ -17,11 +17,16 @@ Welcome to the UPtown Pigeon gaming wiki!
 
 # Gameplay/Genre
 
+The Gameplay is a 2.5D side scrolling "beat-em up" with Platforming/puzzle solving elements. The general concept consists of defeating enemies as you move from left to right until you reach the end of each level where the player must defeat a Boss.  This is very much in the style of Castle Crashers (One of our main influences as detailed in the influences page).
+
+However, we have added a twist to the basic concept, and added puzzle elements that must be solved for story/level progression or for various optional items.    
+
+
 # Plot Summary
 
 # [Influences](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Influences)
 ### [Castle Crashers](https://www.youtube.com/watch?v=9d0VXoJ5qyc) 
-Castle Crashers is a great example of a 2.5D Brawler, and is our main influence for this aspect of the game. We have looked at this game majorily for our movement both for the camera and the Player.
+Castle Crashers is a great example of a 2.5D Brawler, and is our main influence for this aspect of the game. We have looked at this game majorly for our movement both for the camera and the Player.
    ![](http://www.mobygames.com/images/shots/l/430538-castle-crashers-xbox-360-screenshot-dive-in-and-throw-combos.jpg)
 
 ### [Limbo](https://www.youtube.com/watch?v=wUc7hQvBdNs)
