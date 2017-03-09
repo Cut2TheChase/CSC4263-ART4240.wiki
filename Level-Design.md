@@ -48,8 +48,17 @@ The Levels sequence of events is as follows:
 9. Player eventually encounters screen with similar design to object previously encountered.  This object, however, is on a higher plane than the player and pulls the player to it. Allowing player to pass impassable terrain.
    * Player shown fishing rod can attack diagonally in addition to horizontally 
    * Player shown some objects are pulled to you while others pull you to them when the fishing rod is used
-10. (TBD) Introduction of any additional enemies
-11. (TBD) Puzzle 1 (Possibly involving upward movement and platforming)
-12. (TBD) Puzzle 2 involving enemies
-14. (TBD) Pre Boss area 
-15. (TBD) Boss
+10. Player is introduced to flying enemies that dive
+   * Player may time the enemies dive with their swings to deal damage.
+   * Player may use the fishing rod to pull flying enemies to the ground before being able to deal damage to them.
+11. Player must traverse a platforming puzzle
+   * Player must jump on platforms and move up and down the screen to get through this puzzle.
+12. Player must traverse a puzzle similar to previously implemented puzzles while dealing with attacks from enemies
+   * The puzzle will be similar in complexity to previously given challenges but will also feature enemies that block key elements of the puzzle so that they must be defeated to effectively solve the puzzle
+13. Obligatory pre-boss checkpoint
+   * Checkpoint will have restorative resources to help the player prepare for the challenge ahead
+14. Boss and collection of first major memory
+   * The Boss will consist of a large ancient tree possessed by a dark force
+   * The Boss will drop previously encountered enemies from its branches
+   * The enemies will either drop more as the battle progresses or they will be dropped at regular intervals
+   * After completing the battle the player will receive a major memory memory which will progress the plot by giving insight into the boys memories
