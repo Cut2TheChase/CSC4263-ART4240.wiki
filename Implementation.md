@@ -1,8 +1,13 @@
 1. User Interface
-   * For the user interface we will be using a combination of the built in Unity GUI elements and advanced object manipulation
-   * For Scene transitions between different stages of the game (start screen, gameplay, gameover,...) we will most likely rely heavily on the built in GUI to code transitions to GUI buttons while ingame UI features will most likely refer more heavily on object manipulation. For example the health and confidence bars may be best implemented using an Arraylist of objects. It is unclear at the moment what will be implemented for saved game features and saving at checkpoints.
-2. Artificial Intelligence(tbd)
-3. Art(tbd)
-4. Level Design(tbd)
-5. Scripting & Documentation
-  * For scripting we will be using C# implementing features of the Unity libraries. We will try to maintain a standard documentation process blending writing/documenting styles of the team so that it seems the documentation is presented in a singular voice.
+   * For the user interface, we will use a combination of the built-in Unity GUI elements and advanced object manipulation.
+   * For scene transitions between different 'menus' of the game (Start Menu, Gameplay, Game Over, etc.) we will rely heavily on Unity's built-in GUI to code transitions using GUI buttons. In-game UI features will most likely rely more heavily on object manipulation. For example, the Health and Confidence bars may be best implemented using an Arraylist of objects. 
+2. Artificial Intelligence(TDB)
+3. Art(TDB)
+4. Level Design
+  * Levels will be designed in Unity's 2D mode.
+  * Level construction begins from the boss at the end of the level, then proceeds from the beginning of the level. This allows a level to always have a "complete" form that can played through fully, regardless of time constraints or setbacks.
+  * A checkpoint feature will be implemented by using scene transitions to mark a checkpoint (where the player respawns upon death). The ability to choose checkpoints from the Start Menu (i.e. from a different session) are TBD.
+5. Scripting
+  * For scripting, we will be coding in C#, using features of the standard Unity libraries. 
+6. Documentation
+  * We will maintain a standard documentation process by blending writing and documenting styles of the team so that documentation is presented in a singular voice.
