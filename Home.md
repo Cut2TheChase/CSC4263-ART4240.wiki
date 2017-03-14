@@ -38,7 +38,7 @@ Limbo has a lot of great story and puzzle elements, and these parts of Limbo are
    ![](http://img1.wikia.nocookie.net/__cb13/limbo/images/5/50/Wiki-background)
 
 ### [Braid](https://www.youtube.com/watch?v=dELboJ9Miio)
-Braid has some strong puzzle elements, as well as an expressive watercolor style. The puzzles are insightful for our puzzle mechanics, as Braid uses a simple mechanic to make increasingly more difficult puzzles. The watercolor style is something that we are hoping to play around with for our background art assets for a "dreamlike" style.
+Braid has some strong puzzle elements, as well as an expressive watercolor style. The puzzles are insightful for our puzzle mechanics, as Braid uses a simple mechanic to make increasingly more difficult puzzles. The watercolor style is what inspired us for our background art assets to give the background a more "dreamlike" style.
    ![](http://learningworksforkids.com/wp-content/uploads/Braid-screen01.jpg)
 # [Level Design](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Level-Design)
 
