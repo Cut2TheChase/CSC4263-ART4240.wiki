@@ -16,16 +16,7 @@ Welcome to the UPtown Pigeon gaming wiki!
 
 
 # [Gameplay/Genre](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/GamePlay-Genre)
-
-The Gameplay is a 2.5D side scrolling "beat-em up" with Platforming/puzzle solving elements. The general concept consists of defeating enemies as you move from left to right until you reach the end of each level where the player must defeat a Boss.  This is very much in the style of Castle Crashers (One of our main influences as detailed in the [Influences](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Influences) page).
-
-However, we have added a twist to the basic concept, and added puzzle elements that must be solved for story/level progression or for various optional items.
-
-The story of the game follows a child through a world composed of dreams and nightmares colliding. In this dreamscape the child must traverse both deadly enemies and tricky puzzles to regain his lost memories hidden throughout. While we have many ideas of different areas that delve into different aspects of the mind and human psyche, for this project we are going to focus solely on the first level which takes place in a dark forest. In this level the child will have to face his fears of the dark and isolation. The player (as the child) will have to overcome shadowy creatures alone to reach the goal finding memories along the way that will shed some light on the story.
-
-In addition to a health bar (which comes standard in many games) the player will also have a confidence meter which will represent the child's confidence as different obstacles and challenges are met. The goal is to have the confidence meter be used for special abilities which are as of yet undefined. Also the meter will go up when the player successfully strikes an enemy and down when struck by an enemy. 
-
-
+  
 # [Plot Summary](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Plot-Summary)
 
 # [Influences](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Influences)
