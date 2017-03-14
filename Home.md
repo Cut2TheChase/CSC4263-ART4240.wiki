@@ -43,68 +43,8 @@ Braid has some strong puzzle elements, as well as an expressive watercolor style
 # [Level Design](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Level-Design)
 
 ### Scene Design 
-
-The game will be broken into basically three types of scenes differentiated entirely by the action of the camera.  
-
-   1. The Default screen style will be a "Dynamic" camera that follows the players movement both horizontally and vertically in the 2.5D game space.  
-
-   2.  The second type of scene style will involve a "Static" camera.  In this scene the camera will remain motionless as the player moves around the 2.5D space.  The player can move around within the confines of the camera's view, but will be unable to move past the edge of the camera sightlines.  
-
-   3.  The final will be a "Hybrid" camera style and will involve the camera moving dynamically within a defined static space.  In other words the camera will follow the player dynamically until certain x or y values are reached at which point the camera and the player will be unable to move any further in the given direction. 
-
+  
 ### GameFlow
-The goal is to design the game in such a way as to avoid unnecessary breaks in the flow of gameplay.  We seek to strategically teach the player through gameplay as they progress through the game, as opposed to implementing formal text based or cutscene based tutorials.
-
-The Levels sequence of events is as follows:
-
-1. Player begins in an empty scene with a wall to their left
-   * The player is forced to move forward teaching the ultimate goal of left to right traversal of the level
-   * Player is introduced to dynamic camera movement 
-2. Player encounters single enemy spawning directly to right of player.  Upon enemy spawn health bar is displayed and becomes full
-   * Player is introduced to simple button mashing attack mechanic
-   * Player is introduced to antagonist of game and the qualifications of losing a life (losing all health)
-3. Player Encounters multiple enemies that spawn around the player. (Enemies behind player spawn out of aggro range initially)
-   * Although player knows to move forward the player now sees enemies can appear in any direction
-   * Player is introduced to range of weapon as he/she fights enemies in multiple locations in the 2.5D Space
-   * Player introduced to Static camera scene, which requires a condition (killing the enemies) before allowing the player to progress
-   * Player shown the Player character may need to move left to accomplish an objective before being able to progress
-4. Player falls vertically down into an unavoidable trap.  Must jump to escape.
-   * Player introduced to the jumping mechanic
-   * Seed planted for future platforming
-5. Player encounters first Static camera lock event in which all enemies must be killed.  
-   * Player receives first memory upon completion (must be picked up before progress can be made)
-   * Player associates memory with progression (be it story or otherwise)
-6. Player receives fishing rod from memory, and fishing rod attack animation is automatically shown to player upon acquisition
-   * Player shown memories can grant special items
-   * Player shown fishing rod has a longer range than primary weapon
-6. Player encounter 2nd Static camera lone enemy is placed out of reach of character sword forcing player to attack with fishing rod. Attacking with fishing rod pulls enemy to player without killing it allowing for further progress.
-   * Player shown fishing rod pulls enemies to the player
-   * Player shown fishing rod does less damage than primary weapon
-   * Player shown fishing rod can stun enemies
-   * Player associates fishing rod with puzzle solving
-   * Player shown he/she must switch between fishing rod and sword to defeat enemies
-7. Player encounters screen with enemies and impassable crevice with object on side opposite player.  The object should have a strong indication it can be moved.  Player will naturally attempt to use fishing rod on box because it is the only item introduced which has interacted with objects at range
-   * Player shown fishing rod can interact with both enemies and world objects
-   * fishing rod further associated with puzzle solving
-8. Player battles through more enemies to break up tutorial and basic beat em up fun
-9. Player eventually encounters screen with similar design to object previously encountered.  This object, however, is on a higher plane than the player and pulls the player to it. Allowing player to pass impassable terrain.
-   * Player shown fishing rod can attack diagonally in addition to horizontally 
-   * Player shown some objects are pulled to you while others pull you to them when the fishing rod is used
-10. Player is introduced to flying enemies that dive
-   * Player may time the enemies dive with their swings to deal damage.
-   * Player may use the fishing rod to pull flying enemies to the ground before being able to deal damage to them.
-11. Player must traverse a platforming puzzle
-   * Player must jump on platforms and move up and down the screen to get through this puzzle.
-12. Player must traverse a puzzle similar to previously implemented puzzles while dealing with attacks from enemies
-   * The puzzle will be similar in complexity to previously given challenges but will also feature enemies that block key elements of the puzzle so that they must be defeated to effectively solve the puzzle
-14. Obligatory pre-boss checkpoint
-   * Checkpoint will have restorative resources to help the player prepare for the challenge ahead 
-15. Boss and collection of first major memory
-   * The Boss will consist of a large ancient tree possessed by a dark force
-   * The Boss will drop previously encountered enemies from its branches
-   * The enemies will either drop more as the battle progresses or they will be dropped at regular intervals
-   * After completing the battle the player will receive a major memory memory which will progress the plot by giving insight into the boys memories
-
-
-
+  
+  
 # [Implementation](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Implementation)
