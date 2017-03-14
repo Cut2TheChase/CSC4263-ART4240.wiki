@@ -15,3 +15,5 @@
 
 ### 6. [Implementation](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Implementation)  
 
+### 7. [Artwork](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Artwork)
+
