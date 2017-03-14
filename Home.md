@@ -44,3 +44,5 @@ In addition to a health bar (which comes standard in many games) the player will
   
   
 # [Implementation](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Implementation)
+
+# [Artwork](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Artwork)
