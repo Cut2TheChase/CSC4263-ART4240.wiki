@@ -8,7 +8,7 @@
   * Level construction begins from the boss at the end of the level, then proceeds from the beginning of the level. This allows a level to always have a "complete" form that can played through fully, regardless of time constraints or setbacks.
   * A checkpoint feature will be implemented by using scene transitions to mark a checkpoint (where the player respawns upon death). The ability to choose checkpoints from the Start Menu (i.e. from a different session) are TBD.
 5. State Diagram
-![](http://imgur.com/opbwbp7)
+![](http://i.imgur.com/opbwbp7.jpg)
 6. Scripting
   * For scripting, we will be coding in C#, using features of the standard Unity libraries. 
 7. Documentation
