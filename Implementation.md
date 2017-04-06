@@ -7,7 +7,9 @@
   * Levels will be designed in Unity's 2D mode.
   * Level construction begins from the boss at the end of the level, then proceeds from the beginning of the level. This allows a level to always have a "complete" form that can played through fully, regardless of time constraints or setbacks.
   * A checkpoint feature will be implemented by using scene transitions to mark a checkpoint (where the player respawns upon death). The ability to choose checkpoints from the Start Menu (i.e. from a different session) are TBD.
-5. Scripting
+5. State Diagram
+![](http://imgur.com/opbwbp7)
+6. Scripting
   * For scripting, we will be coding in C#, using features of the standard Unity libraries. 
-6. Documentation
+7. Documentation
   * We will maintain a standard documentation process by blending writing and documenting styles of the team so that documentation is presented in a singular voice.
