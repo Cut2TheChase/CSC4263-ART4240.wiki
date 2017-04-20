@@ -12,7 +12,7 @@
 
 ### 6. [Artwork](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Artwork)
 
-### 7. [Audio]https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Audio
+### 7. [Audio](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Audio)
 
 ### 8. [Influences](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Influences) 
 * Castle Crashers  
