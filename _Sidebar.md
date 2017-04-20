@@ -5,8 +5,7 @@
 ### 3. [Plot Summary](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Plot-Summary)
 
 ### 4. [Level Design](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Level-Design)  
-* Scene Design
-* Game Flow
+* [Level 1](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Level-1---Dark-Woods)
 
 ### 5. [Implementation](https://github.com/Cut2TheChase/CSC4263-ART4240/wiki/Implementation)  
 
