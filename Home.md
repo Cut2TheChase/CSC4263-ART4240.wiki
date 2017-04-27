@@ -2,15 +2,16 @@ Welcome to the gaming wiki for _Fugue_ by UPtown Pigeon!
 
 # Development Team
 
-|Name	           |GitHub Name	        |General Role             |
-|------------------|:-------------------|:------------------------|
-|Mitchell Aucoin   |mightyadamyoung	|User Interface           |
-|Steven Bernard	   |Cut2TheChase	|Artifical Intelligence   |
-|Spencer Bogran	   |Spoinker	        |Artist                   |
-|Michael Marchese  |cheesetiger251	|Level Design             |
-|Jonathan Nguyen   |JonOfThan	        |Scripting, Documentation |
+|Name	               |GitHub Name	    |General Role                  |
+|----------------------|:-------------------|:-----------------------------|
+|Mitchell Aucoin       |mightyadamyoung	    |User Interface/Testing        |
+|Steven Bernard	       |Cut2TheChase	    |AI/Art/Player Movement        |
+|Spencer Bogran	       |Spoinker	    |Artist                        |
+|Michael Marchese      |cheesetiger251	    |Level Design/Camera Design    |
+|Jonathan Nguyen       |JonOfThan	    |Scripting/Documentation/Story |
+|Tiberius Scheuermann* |N/A                 |Musician                      |
 
-
+*Not a part of the class. Outside source.
 
 
 
